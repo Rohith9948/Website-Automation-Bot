@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+logs/
+screenshots/
+.DS_Store
+.vscode/
+.idea/
+*.log
+chromedriver*
+
